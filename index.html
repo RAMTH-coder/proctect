@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="proctect คอนเซ็ปต์อุปกรณ์แม่เหล็กติดหลัง iPhone สำหรับบัตรหนึ่งใบและถุงยางอนามัยในซองเดิม">
+  <title>proctect — Protection that fits.</title>
+  <link rel="icon" href="assets/proctect.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/heroui.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">ข้ามไปยังเนื้อหา</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#top" aria-label="proctect หน้าแรก">proctect<span aria-hidden="true">.</span></a>
+      <nav class="site-nav" aria-label="เมนูหลัก">
+        <a href="#overview">ภาพรวม</a>
+        <a href="#mechanism">กลไก</a>
+        <a href="#materials">วัสดุ</a>
+      </nav>
+      <a class="button button--outline header-action" href="#mechanism">ลองดีดบัตร <span class="arrow" aria-hidden="true"></span></a>
+    </div>
+    <div class="reading-line" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="overview" aria-labelledby="hero-title">
+      <div class="hero-visual">
+        <img src="assets/proctect-hero.webp" width="1450" height="1088" fetchpriority="high"
+          alt="proctect สี Graphite Black ติดบน iPhone 15 Pro สี Natural Titanium">
+      </div>
+      <div class="shell hero-content">
+        <h1 id="hero-title" lang="en">Protection<br><span>that fits.</span></h1>
+        <p>พกความพร้อมให้เป็นเรื่องธรรมดา</p>
+        <p class="hero-description">อุปกรณ์แม่เหล็กติดหลัง iPhone สำหรับบัตรหนึ่งใบและถุงยางอนามัยในซองเดิม</p>
+        <div class="hero-actions">
+          <a class="button button--primary hero-action" href="#mechanism">
+            สัมผัสกลไก <span class="arrow arrow-down" aria-hidden="true"></span>
+          </a>
+          <a class="hero-materials" href="#materials">ดูวัสดุ <span class="arrow" aria-hidden="true"></span></a>
+        </div>
+      </div>
+      <div class="shell hero-caption">
+        <span lang="en"><i class="finish-swatch" aria-hidden="true"></i> Graphite Black</span>
+        <span>คอนเซ็ปต์สำหรับ iPhone 15 Pro</span>
+      </div>
+    </section>
+
+    <section class="mechanism section-light" id="mechanism" aria-labelledby="mechanism-title">
+      <div class="shell section-space">
+        <div class="section-intro" data-scroll-reveal>
+          <h2 id="mechanism-title" lang="en">Press. Slide. Carry.</h2>
+          <p>กดคันโยกหรือเลื่อนแถบสาธิตเพื่อดูบัตรเคลื่อนตามราง ดันกลับแล้วแป้น TPU จะหนีบขอบบัตรไว้ ทั้งหมดทำได้ขณะฝาปิดอยู่</p>
+        </div>
+
+        <div class="demo" data-state="stowed">
+          <figure class="demo-stage" id="card-visual">
+            <img class="demo-image" src="assets/mechanism-stowed.webp" width="1774" height="887" loading="lazy"
+              alt="มุมสูงของ proctect แสดงช่องบัตรและคันกดขณะปิดฝา">
+            <div class="card-track" aria-hidden="true">
+              <div class="demo-card">
+                <img src="assets/mechanism-ejected.webp" width="1774" height="887" alt="" loading="lazy">
+              </div>
+            </div>
+            <button class="button button--icon-only demo-hotspot" type="button" data-demo-control
+              aria-label="ดีดบัตรออก" aria-controls="card-visual" hidden>
+              <span aria-hidden="true"></span>
+            </button>
+          </figure>
+          <div class="demo-dock">
+            <div class="demo-status" role="status" aria-live="polite">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="card-status">บัตรอยู่ในช่องเก็บ</span>
+            </div>
+            <div class="travel-control" id="travel-control" hidden>
+              <label class="sr-only" for="card-travel">ระยะเลื่อนบัตรในเดโม</label>
+              <span aria-hidden="true">เก็บ</span>
+              <input type="range" id="card-travel" min="0" max="100" value="0" aria-valuetext="เก็บบัตรในช่องแล้ว" aria-controls="card-visual">
+              <span aria-hidden="true">เลื่อนออก</span>
+            </div>
+            <button class="button button--primary solid-button" type="button" id="card-toggle" data-demo-control
+              aria-controls="card-visual" hidden>
+              <span id="card-action">ดีดบัตรออก</span> <span class="arrow" aria-hidden="true"></span>
+            </button>
+            <noscript><p class="demo-fallback">เปิด JavaScript เพื่อลองกลไกดีดบัตร</p></noscript>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="construction" id="materials" aria-labelledby="materials-title">
+      <div class="shell section-space">
+        <div class="section-intro construction-intro" data-scroll-reveal>
+          <h2 id="materials-title" lang="en">Built from<br>the details.</h2>
+          <p>ฝาเปิดข้างซ่อนถาดสำหรับถุงยางอนามัยในซองเดิม ช่องบัตรชั้นล่างมีรางเลื่อนแยกจากถาด วัสดุแต่ละชนิดถูกเลือกให้ทำงานต่างกัน</p>
+        </div>
+
+        <figure class="construction-figure" data-scroll-reveal>
+          <img src="assets/side-lid.webp" width="1800" height="598" loading="lazy"
+            alt="ฝาของ proctect เปิดจากด้านข้างให้เห็นถาดใส่ซองเดิมและบัตรในช่องล่าง">
+          <figcaption>ฝาเปิดตามแนวยาว · ถาดเก็บซองและช่องบัตรแยกชั้น</figcaption>
+        </figure>
+
+        <dl class="materials-list">
+          <div class="material-row">
+            <dt><span class="material-code" lang="en">PC</span><span>โพลีคาร์บอเนต</span></dt>
+            <dd>
+              <strong>โครงแข็งสำหรับทรงบาง</strong>
+              <p>PC มีความเหนียวและรับแรงกระแทกได้ดี จึงเลือกใช้ทำโครง ถาด และรางเลื่อน โดยให้ผนังแข็งกั้นขอบบัตรออกจากซอง</p>
+            </dd>
+            <dd class="material-source"><a href="https://solutions.covestro.com/ja/products/Makrolon/Makrolon_000000000000945088" lang="en">Covestro <span class="arrow arrow-up-right" aria-hidden="true"></span></a></dd>
+          </div>
+          <div class="material-row">
+            <dt><span class="material-code" lang="en">TPU</span><span>เทอร์โมพลาสติกโพลียูรีเทน</span></dt>
+            <dd>
+              <strong>สัมผัสยืดหยุ่นตรงจุดที่ต้องจับ</strong>
+              <p>TPU ยืดหยุ่นและทนการเสียดสี ใช้ทำแป้นหนีบที่แตะเฉพาะขอบบัตร และแผ่นสัมผัสที่ฐานเพื่อช่วยลดการไถลขณะดึงบัตร</p>
+            </dd>
+            <dd class="material-source"><a href="https://plastics-rubber.basf.com/global/en/performance_polymers/products/elastollan" lang="en">BASF <span class="arrow arrow-up-right" aria-hidden="true"></span></a></dd>
+          </div>
+          <div class="material-row">
+            <dt><span class="material-code" lang="en">Silicone</span><span>ซิลิโคน</span></dt>
+            <dd>
+              <strong>ซีลนุ่มรอบฝา</strong>
+              <p>วางซิลิโคนในร่องนอกพื้นที่เก็บซอง ให้ซีลยุบตัวเมื่อปิดฝาเพื่อลดช่องว่างตามรอยต่อ</p>
+            </dd>
+            <dd class="material-source"><a href="https://www.wacker.com/h/medias/7461-EN.pdf#page=60" lang="en">Wacker <span class="arrow arrow-up-right" aria-hidden="true"></span></a></dd>
+          </div>
+        </dl>
+        <p class="research-note">วัสดุเป็นตัวเลือกสำหรับต้นแบบ ขณะนี้ proctect อยู่ในขั้นวิจัยและออกแบบ ยังไม่มีผลทดสอบด้านความร้อน แรงกด หรือการซีลของตัวเรือนจริง</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <a class="wordmark" href="#top" aria-label="proctect กลับด้านบน">proctect<span aria-hidden="true">.</span></a>
+        <p>คอนเซ็ปต์อุปกรณ์พกพาส่วนตัว</p>
+      </div>
+      <a class="back-link" href="#top">กลับด้านบน <span class="arrow arrow-up" aria-hidden="true"></span></a>
+    </div>
+  </footer>
+</body>
+</html>
