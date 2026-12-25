@@ -1,0 +1,5 @@
+{
+  "installCommand": "npx --yes pnpm@11.25.0 --dir v2 install --frozen-lockfile --ignore-scripts",
+  "buildCommand": "node v2/build.mjs && mkdir -p dist && cp v2/index.html dist/index.html",
+  "outputDirectory": "dist"
+}

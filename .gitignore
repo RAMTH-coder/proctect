@@ -4,3 +4,6 @@
 /DESIGN.md
 /assets/card-ejected.webp
 /assets/card-stowed.webp
+
+.env*
+/dist/
